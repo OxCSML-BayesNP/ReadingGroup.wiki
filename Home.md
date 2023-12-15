@@ -22,6 +22,19 @@ https://arxiv.org/abs/2306.11380
 https://arxiv.org/abs/2310.11527
 * Generalized test utilities for long-tail performance in extreme multi-label classification. E. Schultheis et al.
 [link](https://openreview.net/forum?id=jze2r6RDFz&referrer=%5Bthe%20profile%20of%20Krzysztof%20Dembczynski%5D(%2Fprofile%3Fid%3D~Krzysztof_Dembczynski1))
+* Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification . T. Ke et al. https://openreview.net/forum?id=Z1W0u3Cr74
+* Riemannian Laplace approximations for Bayesian neural networks . F. Bergamin et al. https://arxiv.org/abs/2306.07158
+* Function Space Bayesian Pseudocoreset for Bayesian Neural Networks. B. Kim et al. https://openreview.net/forum?id=VTtUDU9YNE
+* On permutation symmetries in Bayesian neural network posteriors: a variational perspective. S. Rossi et al. https://arxiv.org/abs/2310.10171
+* Joint Bayesian Inference of Graphical Structure and Parameters with a Single Generative Flow Network. T. Deleu et al. https://arxiv.org/abs/2305.19366
+* Conditional score-based diffusion models for Bayesian inference in infinite dimensions. L. Baldassari et al. https://arxiv.org/abs/2305.19147
+* Compression with Bayesian Implicit Neural Representations. Z. Guo et al. https://arxiv.org/abs/2305.19185
+* On the Asymptotic Learning Curves of Kernel Ridge Regression under Power-law Decay. Y. Li et al. https://openreview.net/forum?id=E4P5kVSKlT
+* Limits, approximation and size transferability for GNNs on sparse graphs via graphops. T. Le and S. Jegelka. https://arxiv.org/abs/2306.04495
+* Learning Regularized Monotone Graphon Mean-Field Games. https://openreview.net/forum?id=XF923QPCGw
+* Equivariant Neural Operator Learning with Graphon Convolution. https://openreview.net/forum?id=EjiA3uWpnc
+* A graphon-signal analysis of graph neural networks. R. Levie. https://arxiv.org/abs/2305.15987
+
 
 ### Large neural networks/NTK
 
