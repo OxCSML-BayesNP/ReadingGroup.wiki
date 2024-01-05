@@ -5,7 +5,14 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 11:00  |   | Neurips papers  | Kia, Stefano, Valentin, François ||
+| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia, Stefano, Valentin, François ||
+| 16/01/2024 | 12:00  | Meeting Room 1  |   | François ||
+| 23/01/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 06/02/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
+| 20/02/2024 | 12:00  | Meeting Room 1  |   | Kia ||
+| 12/03/2024 | 12:00  | Meeting Room 1  |   |  ||
+| 19/03/2024 | 12:00  | Meeting Room 1  |   |  ||
+
 
 
 ## List of potentially interesting papers to read
