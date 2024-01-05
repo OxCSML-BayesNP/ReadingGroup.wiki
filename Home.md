@@ -14,6 +14,8 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 ### Neurips 2023
 
+https://neurips.cc/virtual/2023/papers.html?filter=titles
+
 * Score-based Generative Models with Lévy Processes. E. Yoon et al. 
 https://openreview.net/forum?id=0Wp3VHX0Gm
 * A Bayesian Take on Gaussian Process Networks. E. Giudice, J. Kuipers, G. Moffa.
