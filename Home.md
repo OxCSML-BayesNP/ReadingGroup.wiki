@@ -5,7 +5,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia ,<br> Stefano,<br> Valentin (A graphon-signal analysis of graph neural networks. R. Levie.),<br> François ||
+| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia ,<br> Stefano,<br> Valentin (_A graphon-signal analysis of graph neural networks_),<br> François ||
 | 16/01/2024 | 12:00  | Meeting Room 1  |   | François ||
 | 23/01/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
