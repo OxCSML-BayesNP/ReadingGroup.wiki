@@ -56,6 +56,8 @@ https://arxiv.org/abs/2310.11527
 
 ### Networks
 
+* Graphon Neural Networks and the Transferability of Graph Neural Networks. Ruis, Chamon, Ribeiro. Neurips 2020. https://arxiv.org/abs/2006.03548
+
 ### Bayesian nonparametrics, power-laws
 
 
