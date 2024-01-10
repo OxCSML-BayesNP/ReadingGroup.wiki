@@ -5,7 +5,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano,<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François ||
+| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano,<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François (_Abide by the law..._) ||
 | 16/01/2024 | 12:00  | Meeting Room 1  |   | François ||
 | 23/01/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
@@ -23,6 +23,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 https://neurips.cc/virtual/2023/papers.html?filter=titles
 
+* Abide by the law and follow the flow. Marcotte, Gribonval, Peyré. https://arxiv.org/abs/2307.00144
 * Score-based Generative Models with Lévy Processes. E. Yoon et al. 
 https://openreview.net/forum?id=0Wp3VHX0Gm
 * A Bayesian Take on Gaussian Process Networks. E. Giudice, J. Kuipers, G. Moffa.
