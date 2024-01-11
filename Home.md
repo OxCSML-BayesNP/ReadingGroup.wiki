@@ -5,7 +5,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano,<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François (_Abide by the law and follow the flow_) ||
+| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano (_Thin and Deep Gaussian processes_),<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François (_Abide by the law and follow the flow_) ||
 | 16/01/2024 | 12:00  | Meeting Room 1  |   | François ||
 | 23/01/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
