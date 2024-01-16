@@ -61,7 +61,7 @@ https://arxiv.org/abs/2310.11527
 
 ### Online learning 
 
-* Online k-means Clustering. Vincent Cohen-Addad, Benjamin Guedj, Varun Kanade, Guy Rom. PMLR. 2021. http://proceedings.mlr.press/v130/cohen-addad21a.html
+* Online k-means Clustering. Cohen-Addad, Guedj, Kanade, Rom. PMLR. 2021. http://proceedings.mlr.press/v130/cohen-addad21a.html
 
 ### Bayesian nonparametrics, power-laws
 
