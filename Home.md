@@ -59,6 +59,10 @@ https://arxiv.org/abs/2310.11527
 
 * Graphon Neural Networks and the Transferability of Graph Neural Networks. Ruis, Chamon, Ribeiro. Neurips 2020. https://arxiv.org/abs/2006.03548
 
+### Online learning 
+
+* Online k-means Clustering http://proceedings.mlr.press/v130/cohen-addad21a.html
+
 ### Bayesian nonparametrics, power-laws
 
 
