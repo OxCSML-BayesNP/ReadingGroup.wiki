@@ -65,5 +65,9 @@ https://arxiv.org/abs/2310.11527
 
 ### Bayesian nonparametrics, power-laws
 
+### Knowledge distillation
+
+* Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning. Allen-Zhu and Li. ICLR 2023. https://openreview.net/forum?id=Uuf2q9TfXGA
+
 
 
