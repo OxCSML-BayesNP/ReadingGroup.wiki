@@ -7,7 +7,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | --- | ---| --- | ---| ---| ---|
 | 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano (_Thin and Deep Gaussian processes_),<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François (_Abide by the law and follow the flow_) ||
 | 16/01/2024 | 12:00  | 1.20  | The Quantization Model of Neural Scaling https://openreview.net/forum?id=3tbTw2ga8K  | François ||
-| 23/01/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 23/01/2024 | 12:00  | Meeting Room 1  | [Sequence Modeling with Multiresolution Convolutional Memory](https://arxiv.org/abs/2305.01638) | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
 | 20/02/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 | 12/03/2024 | 12:00  | Meeting Room 1  |   |  ||
@@ -68,6 +68,12 @@ https://arxiv.org/abs/2310.11527
 ### Knowledge distillation
 
 * Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning. Allen-Zhu and Li. ICLR 2023. https://openreview.net/forum?id=Uuf2q9TfXGA
+
+### Sequence modelling
+
+* [Sequence Modeling with Multiresolution Convolutional Memory. Shi, J., Ke, A. W., and Fox, E. B. ICML 2023.](https://arxiv.org/abs/2305.01638)
+
+
 
 
 
