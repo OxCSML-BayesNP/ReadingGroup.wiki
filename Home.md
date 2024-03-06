@@ -9,7 +9,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 16/01/2024 | 12:00  | 1.20  | [The Quantization Model of Neural Scaling](https://openreview.net/forum?id=3tbTw2ga8K)  | François ||
 | 23/01/2024 | 12:00  | Meeting Room 1  | [Sequence Modeling with Multiresolution Convolutional Memory](https://arxiv.org/abs/2305.01638) | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  | [Bayesian inference of network structure from unreliable data](https://academic.oup.com/comnet/article/8/6/cnaa046/6161493)  | Valentin ||
-| 20/02/2024 | 12:00  | Meeting Room 1  |  [[Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820)](https://arxiv.org/abs/2010.11820) | Kia ||
+| 20/02/2024 | 12:00  | Meeting Room 1  |  [Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820) | Kia ||
 | 12/03/2024 | 12:00  | Meeting Room 1  |   |  ||
 | 19/03/2024 | 12:00  | Meeting Room 1  |   |  ||
 
