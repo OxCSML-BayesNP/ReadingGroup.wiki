@@ -71,9 +71,10 @@ https://arxiv.org/abs/2310.11527
 
 ### Sequence modelling
 
-* [Sequence Modeling with Multiresolution Convolutional Memory. Shi, J., Ke, A. W., and Fox, E. B. ICML 2023.](https://arxiv.org/abs/2305.01638)
+* Sequence Modeling with Multiresolution Convolutional Memory. Shi, J., Ke, A. W., and Fox, E. B. ICML 2023. https://arxiv.org/abs/2305.01638
 
+### Prediction-powered inference
 
-
-
+* Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
+* Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
 
