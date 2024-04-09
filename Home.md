@@ -11,7 +11,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 06/02/2024 | 12:00  | Meeting Room 1  | [Bayesian inference of network structure from unreliable data](https://academic.oup.com/comnet/article/8/6/cnaa046/6161493)  | Valentin ||
 | 20/02/2024 | 12:00  | Meeting Room 1  |  [Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820) | Kia ||
 | 12/03/2024 | 12:00  | Meeting Room 1  |  [Active Statistical Inference](https://arxiv.org/abs/2403.03208) | François  ||
-| 16/04/2024 | 12:00  | Meeting Room 1  |  [Equivariant Neural Operator Learning with Graphon Convolution](https://arxiv.org/pdf/2311.10908.pdf) | Valentin ||
+| 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
 
 
 
@@ -23,16 +23,16 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 https://neurips.cc/virtual/2023/papers.html?filter=titles
 
-* Abide by the law and follow the flow. Marcotte, Gribonval, Peyré. https://arxiv.org/abs/2307.00144
+* :white_check_mark: Abide by the law and follow the flow. Marcotte, Gribonval, Peyré. https://arxiv.org/abs/2307.00144
 * Score-based Generative Models with Lévy Processes. E. Yoon et al. 
 https://openreview.net/forum?id=0Wp3VHX0Gm
 * A Bayesian Take on Gaussian Process Networks. E. Giudice, J. Kuipers, G. Moffa.
 https://arxiv.org/abs/2306.11380
-* Thin and Deep Gaussian processes. D de Souza et al. 
+* :white_check_mark:  Thin and Deep Gaussian processes. D de Souza et al. 
 https://arxiv.org/abs/2310.11527
 * Generalized test utilities for long-tail performance in extreme multi-label classification. E. Schultheis et al.
 [link](https://openreview.net/forum?id=jze2r6RDFz&referrer=%5Bthe%20profile%20of%20Krzysztof%20Dembczynski%5D(%2Fprofile%3Fid%3D~Krzysztof_Dembczynski1))
-* Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification . T. Ke et al. https://openreview.net/forum?id=Z1W0u3Cr74
+* :white_check_mark:  Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification . T. Ke et al. https://openreview.net/forum?id=Z1W0u3Cr74
 * Riemannian Laplace approximations for Bayesian neural networks . F. Bergamin et al. https://arxiv.org/abs/2306.07158
 * Function Space Bayesian Pseudocoreset for Bayesian Neural Networks. B. Kim et al. https://openreview.net/forum?id=VTtUDU9YNE
 * On permutation symmetries in Bayesian neural network posteriors: a variational perspective. S. Rossi et al. https://arxiv.org/abs/2310.10171
@@ -43,7 +43,7 @@ https://arxiv.org/abs/2310.11527
 * Limits, approximation and size transferability for GNNs on sparse graphs via graphops. T. Le and S. Jegelka. https://arxiv.org/abs/2306.04495
 * Learning Regularized Monotone Graphon Mean-Field Games. https://openreview.net/forum?id=XF923QPCGw
 * Equivariant Neural Operator Learning with Graphon Convolution. https://openreview.net/forum?id=EjiA3uWpnc
-* A graphon-signal analysis of graph neural networks. R. Levie. https://arxiv.org/abs/2305.15987
+* :white_check_mark:  A graphon-signal analysis of graph neural networks. R. Levie. https://arxiv.org/abs/2305.15987
 
 
 ### Large neural networks/NTK
@@ -57,7 +57,7 @@ https://arxiv.org/abs/2310.11527
 
 ### Networks
 
-* Graphon Neural Networks and the Transferability of Graph Neural Networks. Ruis, Chamon, Ribeiro. Neurips 2020. https://arxiv.org/abs/2006.03548
+* :white_check_mark:  Graphon Neural Networks and the Transferability of Graph Neural Networks. Ruis, Chamon, Ribeiro. Neurips 2020. https://arxiv.org/abs/2006.03548
 
 ### Online learning 
 
@@ -71,10 +71,10 @@ https://arxiv.org/abs/2310.11527
 
 ### Sequence modelling
 
-* Sequence Modeling with Multiresolution Convolutional Memory. Shi, J., Ke, A. W., and Fox, E. B. ICML 2023. https://arxiv.org/abs/2305.01638
+* :white_check_mark: Sequence Modeling with Multiresolution Convolutional Memory. Shi, J., Ke, A. W., and Fox, E. B. ICML 2023. https://arxiv.org/abs/2305.01638
 
 ### Prediction-powered inference
 
 * Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
-* Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
+* :white_check_mark: Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
 
