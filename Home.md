@@ -5,12 +5,15 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 11:00  | Meeting Room 1  | Neurips papers  | Kia (_Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification_),<br> Stefano (_Thin and Deep Gaussian processes_),<br> Valentin (_A graphon-signal analysis of GNNs_),<br> François (_Abide by the law and follow the flow_) ||
+| 12/01/2024 | 11:00  | Meeting Room 1  | Abide by the law and follow the flow |François ||
+| | 11:30  |  | A graphon-signal analysis of GNNs | Valentin  ||
+| | 12:00  |  | Thin and Deep Gaussian processes |Stefano  ||
+| | 12:30  |  | Revisiting Logistic-softmax Likelihood in Bayesian Meta-Learning for Few-Shot Classification | Kia  ||
 | 16/01/2024 | 12:00  | 1.20  | [The Quantization Model of Neural Scaling](https://openreview.net/forum?id=3tbTw2ga8K)  | François ||
 | 23/01/2024 | 12:00  | Meeting Room 1  | [Sequence Modeling with Multiresolution Convolutional Memory](https://arxiv.org/abs/2305.01638) | Stefano ||
 | 06/02/2024 | 12:00  | Meeting Room 1  | [Bayesian inference of network structure from unreliable data](https://academic.oup.com/comnet/article/8/6/cnaa046/6161493)  | Valentin ||
 | 20/02/2024 | 12:00  | Meeting Room 1  |  [Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820) | Kia ||
-| 12/03/2024 | 12:00  | Meeting Room 1  |  [Active Statistical Inference](https://arxiv.org/abs/2403.03208) | François  ||
+| 12/03/2024 | 12:00  | Meeting Room 1  |  [Active Statistical Inference](https://arxiv.org/abs/2403.03208) x [Prediction-powered inference](https://arxiv.org/abs/2301.09633) | François  ||
 | 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
 
 
@@ -75,6 +78,6 @@ https://arxiv.org/abs/2310.11527
 
 ### Prediction-powered inference
 
-* Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
+* :white_check_mark: Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
 * :white_check_mark: Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
 
