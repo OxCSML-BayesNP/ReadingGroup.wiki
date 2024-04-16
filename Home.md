@@ -65,6 +65,8 @@ https://arxiv.org/abs/2310.11527
 ### Networks
 
 * :white_check_mark:  Graphon Neural Networks and the Transferability of Graph Neural Networks. Ruis, Chamon, Ribeiro. Neurips 2020. https://arxiv.org/abs/2006.03548
+* Generalization Analysis of Message Passing Neural
+Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 
 ### Online learning 
 
