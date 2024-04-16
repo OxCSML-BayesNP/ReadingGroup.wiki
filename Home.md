@@ -15,8 +15,12 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 20/02/2024 | 12:00  | Meeting Room 1  |  [Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820) | Kia ||
 | 12/03/2024 | 12:00  | Meeting Room 1  |  [Active Statistical Inference](https://arxiv.org/abs/2403.03208) x [Prediction-powered inference](https://arxiv.org/abs/2301.09633) | François  ||
 | 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
-
-
+| 07/05/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 14/05/2024 | 12:00  | Meeting Room 1  |   | Kia ||
+| 21/05/2024 | 12:00  | Meeting Room 1  |   | François ||
+| 04/06/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
+| 11/06/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 18/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 
 ## List of potentially interesting papers to read
 
