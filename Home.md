@@ -17,10 +17,11 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
 | 07/05/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 14/05/2024 | 12:00  | Meeting Room 1  |   | Kia ||
-| 21/05/2024 | 12:00  | Meeting Room 1  |   | François ||
+| 21/05/2024 | 12:00  | Meeting Room 1  | Introduction to PAC-Bayes  | Benjamin Guedj||
 | 04/06/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
 | 11/06/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 18/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
+| 25/06/2024 | 12:00  | Meeting Room 1  |   | François ||
 
 ## List of potentially interesting papers to read
 
