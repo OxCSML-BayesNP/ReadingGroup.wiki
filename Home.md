@@ -15,7 +15,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 20/02/2024 | 12:00  | Meeting Room 1  |  [Posterior Re-calibration for Imbalanced Datasets](https://arxiv.org/abs/2010.11820) | Kia ||
 | 12/03/2024 | 12:00  | Meeting Room 1  |  [Active Statistical Inference](https://arxiv.org/abs/2403.03208) x [Prediction-powered inference](https://arxiv.org/abs/2301.09633) | François  ||
 | 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
-| 07/05/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 07/05/2024 | 12:00  | Meeting Room 1  | [Flow matching for generative modeling](https://arxiv.org/abs/2210.02747) | Stefano | |
 | 14/05/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 | 21/05/2024 | 12:00  | Meeting Room 1  | Introduction to PAC-Bayes  | Benjamin Guedj||
 | 04/06/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
@@ -87,4 +87,8 @@ Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 
 * :white_check_mark: Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
 * :white_check_mark: Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
+
+### Generative modeling
+
+* [Flow matching for generative modeling](https://arxiv.org/abs/2210.02747)
 
