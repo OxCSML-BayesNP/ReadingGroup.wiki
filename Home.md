@@ -90,5 +90,4 @@ Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 
 ### Generative modeling
 
-* [Flow matching for generative modeling](https://arxiv.org/abs/2210.02747)
-
+* Flow matching for Generative Modeling. Lipman, Y., Chen, R. T. Q., Ben-Hamu, H., Nickel, M., Le, M. ICLR 2023. https://arxiv.org/abs/2210.02747
