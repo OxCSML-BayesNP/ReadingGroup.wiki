@@ -18,7 +18,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 07/05/2024 | 12:00  | Meeting Room 1  | [Flow matching for generative modeling](https://arxiv.org/abs/2210.02747) | Stefano | |
 | 14/05/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 | 21/05/2024 | 12:00  | Meeting Room 1  | Introduction to PAC-Bayes  | Benjamin Guedj||
-| 04/06/2024 | 12:00  | Meeting Room 1  |   | Valentin ||
+| 04/06/2024 | 12:00  | Meeting Room 1  |[Graphon games: A statistical framework for network games and interventions](https://arxiv.org/pdf/1802.00080)   | Valentin | Only first 5 parts|
 | 11/06/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 18/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 | 25/06/2024 | 12:00  | Meeting Room 1  |   | François ||
