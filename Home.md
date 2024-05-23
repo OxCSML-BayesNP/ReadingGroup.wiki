@@ -17,7 +17,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 16/04/2024 | 12:00  | Meeting Room 1  |  [Graphon Neural Networks and the Transferability of Graph Neural Networks](https://arxiv.org/pdf/2006.03548.pdf) | Valentin ||
 | 07/05/2024 | 12:00  | Meeting Room 1  | [Flow matching for generative modeling](https://arxiv.org/abs/2210.02747) | Stefano | |
 | 14/05/2024 | 12:00  | Meeting Room 1  | [Prediction-Oriented Bayesian Active Learning](https://arxiv.org/abs/2304.08151) | Kia ||
-| 21/05/2024 | 12:00  | Meeting Room 1  | Introduction to PAC-Bayes  | Benjamin Guedj||
+| 24/05/2024 | 16:00  | 1.20  | [Game-theoretic Statistics and safe anytime-valid inference (Ramdas, Grunwald, Vovk, Shafer, StatScience 2023)](https://arxiv.org/abs/2210.01948)  | François||
 | 04/06/2024 | 12:00  | Meeting Room 1  |[Graphon games: A statistical framework for network games and interventions](https://arxiv.org/pdf/1802.00080)   | Valentin | Only first 5 parts|
 | 11/06/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
 | 18/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
