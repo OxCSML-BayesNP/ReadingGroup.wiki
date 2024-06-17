@@ -19,7 +19,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 14/05/2024 | 12:00  | Meeting Room 1  | [Prediction-Oriented Bayesian Active Learning](https://arxiv.org/abs/2304.08151) | Kia ||
 | 24/05/2024 | 16:00  | 1.20  | [Game-theoretic Statistics and safe anytime-valid inference (Ramdas, Grunwald, Vovk, Shafer, StatScience 2023)](https://arxiv.org/abs/2210.01948)  | François||
 | 11/06/2024  | 09:45  | LG.04  |[Graphon games: A statistical framework for network games and interventions](https://arxiv.org/pdf/1802.00080)   | Valentin | |
-| 18/06/2024 | 12:00  | Meeting Room 1  |   | Stefano ||
+| 18/06/2024 | 14:15  | Meeting Room 1  |   | Stefano ||
 | 25/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
 
 ## List of potentially interesting papers to read
@@ -86,7 +86,8 @@ Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 
 * :white_check_mark: Prediction-powered inference. Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I., Zrnic, T. Science 382-6671. https://arxiv.org/abs/2301.09633
 * :white_check_mark: Active Statistical Inference. Zrnic, T., Candès, E. J. arXiv preprint arXiv:2403.03208. https://arxiv.org/abs/2403.03208
+* Bayesian Prediction-Powered Inference. Hofer, R. A., Maynez, J., Dhingra, B., Fisch, A., Globerson, A., Cohen, W. W. arXiv:2405.06034. https://arxiv.org/abs/2405.06034
 
 ### Generative modeling
 
-* Flow matching for Generative Modeling. Lipman, Y., Chen, R. T. Q., Ben-Hamu, H., Nickel, M., Le, M. ICLR 2023. https://arxiv.org/abs/2210.02747
+* :white_check_mark: Flow matching for Generative Modeling. Lipman, Y., Chen, R. T. Q., Ben-Hamu, H., Nickel, M., Le, M. ICLR 2023. https://arxiv.org/abs/2210.02747
