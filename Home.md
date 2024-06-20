@@ -20,7 +20,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 24/05/2024 | 16:00  | 1.20  | [Game-theoretic Statistics and safe anytime-valid inference (Ramdas, Grunwald, Vovk, Shafer, StatScience 2023)](https://arxiv.org/abs/2210.01948)  | François||
 | 11/06/2024  | 09:45  | LG.04  |[Graphon games: A statistical framework for network games and interventions](https://arxiv.org/pdf/1802.00080) | Valentin | |
 | 18/06/2024 | 14:15  | Meeting Room 1  | [Bayesian Prediction-Powered Inference](https://arxiv.org/abs/2405.06034) | Stefano ||
-| 25/06/2024 | 12:00  | Meeting Room 1  |   | Kia ||
+| 25/06/2024 | 12:00  | Meeting Room 1  | [Minimum-Risk Recalibration of Classifiers](https://papers.nips.cc/paper_files/paper/2023/file/dbd6b295535e44f2b8ec0c3f1da7c509-Paper-Conference.pdf)| Kia || 
 
 ## List of potentially interesting papers to read
 
@@ -51,6 +51,7 @@ https://arxiv.org/abs/2310.11527
 * Learning Regularized Monotone Graphon Mean-Field Games. https://openreview.net/forum?id=XF923QPCGw
 * Equivariant Neural Operator Learning with Graphon Convolution. https://openreview.net/forum?id=EjiA3uWpnc
 * :white_check_mark:  A graphon-signal analysis of graph neural networks. R. Levie. https://arxiv.org/abs/2305.15987
+* Class-Conditional Conformal Prediction with Many Classes. https://proceedings.neurips.cc/paper_files/paper/2023/file/cb931eddd563f8d473c355518ce8601c-Paper-Conference.pdf
 
 
 ### Large neural networks/NTK
