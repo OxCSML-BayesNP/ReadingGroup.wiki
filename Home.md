@@ -22,15 +22,14 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 18/06/2024 | 14:15  | Meeting Room 1  | [Bayesian Prediction-Powered Inference](https://arxiv.org/abs/2405.06034) | Stefano ||
 | 25/06/2024 | 12:00  | Meeting Room 1  | [Minimum-Risk Recalibration of Classifiers](https://papers.nips.cc/paper_files/paper/2023/file/dbd6b295535e44f2b8ec0c3f1da7c509-Paper-Conference.pdf)| Kia || 
 | 01/10/2024 | 12:00  | 1.20  |  | François ||
-| 08/10/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
 | 22/10/2024 | 12:00  | Meeting Room 1  | | Stefano ||
 | 05/11/2024 | 12:00  | Meeting Room 1  |  | Kia ||
-| 12/11/2024 | 12:00  | Meeting Room 1  |  | François ||
-| 19/11/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
-| 26/11/2024 | 12:00  | Meeting Room 1  |  | Stefano ||
-| 03/12/2024 | 12:00  | Meeting Room 1  |  | Kia ||
-| 10/12/2024 | 12:00  | Meeting Room 1  |  | François ||
-| 17/12/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
+| 12/11/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
+| 19/11/2024 | 12:00  | Meeting Room 1  |  |  ||
+| 26/11/2024 | 12:00  | Meeting Room 1  |  | ||
+| 03/12/2024 | 12:00  | Meeting Room 1  |  |  ||
+| 10/12/2024 | 12:00  | Meeting Room 1  |  |  ||
+| 17/12/2024 | 12:00  | Meeting Room 1  |  |  ||
 
 ## List of potentially interesting papers to read
 
