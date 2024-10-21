@@ -21,8 +21,8 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 11/06/2024  | 09:45  | LG.04  |[Graphon games: A statistical framework for network games and interventions](https://arxiv.org/pdf/1802.00080) | Valentin | |
 | 18/06/2024 | 14:15  | Meeting Room 1  | [Bayesian Prediction-Powered Inference](https://arxiv.org/abs/2405.06034) | Stefano ||
 | 25/06/2024 | 12:00  | Meeting Room 1  | [Minimum-Risk Recalibration of Classifiers](https://papers.nips.cc/paper_files/paper/2023/file/dbd6b295535e44f2b8ec0c3f1da7c509-Paper-Conference.pdf)| Kia || 
-| 01/10/2024 | 12:00  | 1.20  |  | François ||
-| 22/10/2024 | 12:00  | Meeting Room 1  | | Stefano ||
+| 01/10/2024 | 12:00  | 1.20  | [Tweedie’s Formula and Selection Bias](https://efron.ckirby.su.domains/papers/2011TweediesFormula.pdf)  | François ||
+| 22/10/2024 | 12:00  | Meeting Room 1  | [Robust and Conjugate Gaussian Process Regression (Altamirano et al., 2024)](https://arxiv.org/abs/2311.00463) | Stefano ||
 | 05/11/2024 | 12:00  | Meeting Room 1  |  | Kia ||
 | 12/11/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
 | 19/11/2024 | 12:00  | Meeting Room 1  |  |  ||
