@@ -23,7 +23,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 25/06/2024 | 12:00  | Meeting Room 1  | [Minimum-Risk Recalibration of Classifiers](https://papers.nips.cc/paper_files/paper/2023/file/dbd6b295535e44f2b8ec0c3f1da7c509-Paper-Conference.pdf)| Kia || 
 | 01/10/2024 | 12:00  | 1.20  | [Tweedie’s Formula and Selection Bias](https://efron.ckirby.su.domains/papers/2011TweediesFormula.pdf)  | François ||
 | 22/10/2024 | 12:00  | Meeting Room 1  | [Robust and Conjugate Gaussian Process Regression (Altamirano et al., 2024)](https://arxiv.org/abs/2311.00463) | Stefano ||
-| 05/11/2024 | 12:00  | Meeting Room 1  |  | Kia ||
+| 05/11/2024 | 12:00  | Meeting Room 1  | On Statistical Bias In Active Learning: How and When To Fix It (https://arxiv.org/abs/2101.11665) | Kia ||
 | 12/11/2024 | 12:00  | Meeting Room 1  |  | Valentin ||
 | 19/11/2024 | 12:00  | Meeting Room 1  |  |  ||
 | 26/11/2024 | 12:00  | Meeting Room 1  |  | ||
