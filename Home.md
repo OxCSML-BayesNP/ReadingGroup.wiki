@@ -25,10 +25,9 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 22/10/2024 | 12:00  | Meeting Room 1  | [Robust and Conjugate Gaussian Process Regression (Altamirano et al., 2024)](https://arxiv.org/abs/2311.00463) | Stefano ||
 | 05/11/2024 | 12:00  | Meeting Room 1  | [On Statistical Bias In Active Learning: How and When To Fix It](https://arxiv.org/abs/2101.11665) | Kia ||
 | 19/11/2024 | 12:00  | Meeting Room 1  | [PAC-Bayesian Adversarially Robust Generalization Bounds for GNNs](https://arxiv.org/abs/2402.04038)  | Valentin ||
-| 26/11/2024 | 12:00  | Meeting Room 1  |  | ||
-| 03/12/2024 | 12:00  | Meeting Room 1  |  |  ||
-| 10/12/2024 | 12:00  | Meeting Room 1  |  |  ||
-| 17/12/2024 | 12:00  | Meeting Room 1  |  |  ||
+| 26/11/2024 | 12:00  | Meeting Room 1  |  |François ||
+| 03/12/2024 | 12:00  | Meeting Room 1  |  |Stefano  ||
+| 17/12/2024 | 12:00  | Meeting Room 1  |  |All - Neurips 2024 ||
 
 ## List of potentially interesting papers to read
 
