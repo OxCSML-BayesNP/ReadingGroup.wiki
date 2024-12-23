@@ -102,7 +102,7 @@ Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 
 ### Neurips 2024
 
-### Conformal prediction
+**Conformal prediction**
 
 Boosted Conformal Prediction Intervals
 https://nips.cc/virtual/2024/poster/95004
@@ -128,7 +128,7 @@ https://nips.cc/virtual/2024/poster/94023
 
 
 
-### NTK - large neural nets
+**NTK - large neural nets**
 
 Bounds for the smallest eigenvalue of the NTK for arbitrary spherical data of arbitrary
 https://nips.cc/virtual/2024/poster/93764
@@ -140,7 +140,7 @@ Large Stepsize Gradient Descent for Non-Homogeneous Two-Layer Networks: Margin I
 https://nips.cc/virtual/2024/poster/94399
 
 
-### GNNs
+**GNNs**
 
 Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed
 https://nips.cc/virtual/2024/poster/96832
@@ -155,7 +155,7 @@ On the Impact of Feature Heterophily on Link Prediction with Graph Neural Networ
 https://nips.cc/virtual/2024/poster/96753
 
 
-### Other 
+**Other**
 
 Do Finetti: On Causal Effects for Exchangeable Data
 https://nips.cc/virtual/2024/poster/96631
