@@ -190,5 +190,5 @@ https://nips.cc/virtual/2024/poster/95355
 Is Score Matching Suitable for Estimating Point Processes? 
 https://nips.cc/virtual/2024/poster/95838
 
-https://nips.cc/virtual/2024/poster/93352
 Physics-Informed Variational State-Space Gaussian Processes 
+https://nips.cc/virtual/2024/poster/93352
