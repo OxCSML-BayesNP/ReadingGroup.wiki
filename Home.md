@@ -28,7 +28,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 03/12/2024 | 12:00  | Meeting Room 1  |[Revisiting Optimism and Model Complexity in the Wake of Overparameterized Machine Learning](https://www.stat.berkeley.edu/~ryantibs/papers/rdf.pdf) I will mostly focus on the material covered in these [notes](https://www.stat.berkeley.edu/~ryantibs/talks/simons-mpg-2024.pdf)  |François  ||
 
 
-##2025
+## 2025
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
 | 12/01/2024 | 12:00  | Meeting Room 1  | |All - Neurips 2024 ||
