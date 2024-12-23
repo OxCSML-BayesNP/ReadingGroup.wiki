@@ -99,3 +99,96 @@ Networks on Large Random Graphs. Neurips 2022. https://arxiv.org/abs/2202.00645
 ### Generative modeling
 
 * :white_check_mark: Flow matching for Generative Modeling. Lipman, Y., Chen, R. T. Q., Ben-Hamu, H., Nickel, M., Le, M. ICLR 2023. https://arxiv.org/abs/2210.02747
+
+### Neurips 2024
+
+### Conformal prediction
+
+Boosted Conformal Prediction Intervals
+https://nips.cc/virtual/2024/poster/95004
+
+Large language model validity via enhanced conformal prediction methods
+https://nips.cc/virtual/2024/poster/95729
+
+Robust Conformal Prediction Using Privileged Information 
+https://nips.cc/virtual/2024/poster/93870
+https://arxiv.org/abs/2406.05405
+
+Length Optimization in Conformal Prediction
+https://nips.cc/virtual/2024/poster/96056
+
+An Information Theoretic Perspective on Conformal Prediction
+https://nips.cc/virtual/2024/poster/94151
+
+Conformal Prediction for Class-wise Coverage via Augmented Label Rank Calibration
+https://nips.cc/virtual/2024/poster/94658
+
+Similarity-Navigated Conformal Prediction for Graph Neural Networks 
+https://nips.cc/virtual/2024/poster/94023
+
+
+
+### NTK - large neural nets
+
+Bounds for the smallest eigenvalue of the NTK for arbitrary spherical data of arbitrary
+https://nips.cc/virtual/2024/poster/93764
+
+Shaving Weights with Occam's Razor: Bayesian Sparsification for Neural Networks using the Marginal Likelihood
+https://nips.cc/virtual/2024/poster/95142
+
+Large Stepsize Gradient Descent for Non-Homogeneous Two-Layer Networks: Margin Improvement and Fast Optimization
+https://nips.cc/virtual/2024/poster/94399
+
+
+### GNNs
+
+Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed
+https://nips.cc/virtual/2024/poster/96832
+
+What Is Missing For Graph Homophily? Disentangling Graph Homophily For Graph Neural Networks
+https://nips.cc/virtual/2024/poster/95879
+
+Probabilistic Weather Forecasting with Hierarchical Graph Neural Networks
+https://nips.cc/virtual/2024/poster/93149
+
+On the Impact of Feature Heterophily on Link Prediction with Graph Neural Networks
+https://nips.cc/virtual/2024/poster/96753
+
+
+### Other 
+
+Do Finetti: On Causal Effects for Exchangeable Data
+https://nips.cc/virtual/2024/poster/96631
+
+Bayesian Nonparametrics Meets Data-Driven Distributionally Robust Optimization
+https://nips.cc/virtual/2024/poster/96385
+
+A Unified Recipe for Deriving (Time-Uniform) PAC-Bayes Bounds
+https://nips.cc/virtual/2024/poster/98308
+
+Quasi-Bayes meets Vines
+https://nips.cc/virtual/2024/poster/94131
+
+https://nips.cc/virtual/2024/poster/95321
+Scaling Laws in Linear Regression: Compute, Parameters, and Data
+
+Bias Detection via Signaling
+https://nips.cc/virtual/2024/poster/96686
+
+LLM Processes: Numerical Predictive Distributions Conditioned on Natural Language
+https://nips.cc/virtual/2024/poster/95832
+
+Approximately Equivariant Neural Processes
+https://nips.cc/virtual/2024/poster/94315
+
+Robust Gaussian Processes via Relevance Pursuit
+https://nips.cc/virtual/2024/poster/96603
+
+Decomposable Transformer Point Processes
+https://nips.cc/virtual/2024/poster/95355
+
+Is Score Matching Suitable for Estimating Point Processes? 
+https://nips.cc/virtual/2024/poster/95838
+
+https://nips.cc/virtual/2024/poster/93352
+Physics-Informed Variational State-Space Gaussian Processes 
