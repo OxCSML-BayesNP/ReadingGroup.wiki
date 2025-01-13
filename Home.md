@@ -32,7 +32,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
 | 12/01/2024 | 12:00  | Meeting Room 1  | Some ideas from [Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed](https://nips.cc/virtual/2024/poster/96832) (Valentin) |All - Neurips 2024 ||
-| | 12:15 |  |  | All - Neurips 2024  ||
+| | 12:15 |  | [Length Optimization in Conformal Prediction](https://nips.cc/virtual/2024/poster/96056) (Stefano) | All - Neurips 2024  ||
 | | 12:30  |  |  |All - Neurips 2024  ||
 | | 13:00  |  |  | All - Neurips 2024  ||
 
