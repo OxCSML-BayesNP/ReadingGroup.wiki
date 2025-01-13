@@ -1,5 +1,12 @@
 This reading group at Oxford Statistics covers area related to Bayesian (nonparametric) methods, network modelling, statistical machine learning,  power-laws in empirical data and the analysis of large neural networks. Email François if you are interested in participating, but not in the group. 
 
+## 2025
+| Date  | Time | Room | Paper/Topic | Presenter | Notes |
+| --- | ---| --- | ---| ---| ---|
+| 12/01/2024 | 12:00  | Meeting Room 1  | Some ideas from [Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed](https://nips.cc/virtual/2024/poster/96832) (Valentin) |All - Neurips 2024 ||
+| | 12:15 |  | [Length Optimization in Conformal Prediction](https://nips.cc/virtual/2024/poster/96056) (Stefano) | All - Neurips 2024  ||
+| | 12:30  | | [An Information Theoretic Perspective on Conformal Prediction](https://arxiv.org/pdf/2405.02140) (Kia) |All - Neurips 2024  ||
+| | 13:00  |  | [Boosted Conformal Prediction Intervals](https://arxiv.org/abs/2406.07449) (François) | All - Neurips 2024  ||
 
 ## 2024
 
@@ -28,13 +35,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 03/12/2024 | 12:00  | Meeting Room 1  |[Revisiting Optimism and Model Complexity in the Wake of Overparameterized Machine Learning](https://www.stat.berkeley.edu/~ryantibs/papers/rdf.pdf) I will mostly focus on the material covered in these [notes](https://www.stat.berkeley.edu/~ryantibs/talks/simons-mpg-2024.pdf)  |François  ||
 
 
-## 2025
-| Date  | Time | Room | Paper/Topic | Presenter | Notes |
-| --- | ---| --- | ---| ---| ---|
-| 12/01/2024 | 12:00  | Meeting Room 1  | Some ideas from [Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed](https://nips.cc/virtual/2024/poster/96832) (Valentin) |All - Neurips 2024 ||
-| | 12:15 |  | [Length Optimization in Conformal Prediction](https://nips.cc/virtual/2024/poster/96056) (Stefano) | All - Neurips 2024  ||
-| | 12:30  | | [An Information Theoretic Perspective on Conformal Prediction](https://arxiv.org/pdf/2405.02140) (Kia) |All - Neurips 2024  ||
-| | 13:00  |  |  | All - Neurips 2024  ||
+
 
 ## List of potentially interesting papers to read
 
