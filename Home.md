@@ -8,7 +8,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 |  | 12:30  | | [An Information Theoretic Perspective on Conformal Prediction](https://arxiv.org/pdf/2405.02140) (Kia) |All - Neurips 2024  ||
 | 26/01/2025 | 12:00  |  | [Boosted Conformal Prediction Intervals](https://arxiv.org/abs/2406.07449) (François) | All - Neurips 2024  ||
 | 04/02/2025 | 12:00  | Meeting Room 1  | [A PAC-Bayesian Approach to Generalization Bounds for Graph Neural Networks](https://arxiv.org/abs/2012.07690) |Valentin ||
-| 11/02/2025 | 12:00  | 1.20 | [Data thinning for convolution-closed distributions](https://www.jmlr.org/papers/v25/23-0446.html)](https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf)  | François  ||
+| 11/02/2025 | 12:00  | 1.20 | [Data thinning for convolution-closed distributions](https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf)  | François  ||
 | 18/02/2025 | 12:00  | 1.20/MR1 |   | Stefano  ||
 | 25/02/2025 | 12:00  | 1.20/MR1 |  | Kia  ||
 | 04/03/2025 | 12:00  | 1.20/MR1 |  |      ||
