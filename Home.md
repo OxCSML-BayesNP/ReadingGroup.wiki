@@ -4,10 +4,18 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | Date  | Time | Room | Paper/Topic | Presenter | Notes |
 | --- | ---| --- | ---| ---| ---|
 | 12/01/2025 | 12:00  | Meeting Room 1  | Some ideas from [Temporal Graph Neural Tangent Kernel with Graphon-Guaranteed](https://nips.cc/virtual/2024/poster/96832) (Valentin) |All - Neurips 2024 ||
-| | 12:15 |  | [Length Optimization in Conformal Prediction](https://nips.cc/virtual/2024/poster/96056) (Stefano) | All - Neurips 2024  ||
-| | 12:30  | | [An Information Theoretic Perspective on Conformal Prediction](https://arxiv.org/pdf/2405.02140) (Kia) |All - Neurips 2024  ||
-| | 13:00  |  | [Boosted Conformal Prediction Intervals](https://arxiv.org/abs/2406.07449) (François) | All - Neurips 2024  ||
+| 19/01/2025 | 12:00 |  | [Length Optimization in Conformal Prediction](https://nips.cc/virtual/2024/poster/96056) (Stefano) | All - Neurips 2024  ||01
+|  | 12:30  | | [An Information Theoretic Perspective on Conformal Prediction](https://arxiv.org/pdf/2405.02140) (Kia) |All - Neurips 2024  ||
+| 26/01/2025 | 12:00  |  | [Boosted Conformal Prediction Intervals](https://arxiv.org/abs/2406.07449) (François) | All - Neurips 2024  ||
 | 04/02/2025 | 12:00  | Meeting Room 1  | [A PAC-Bayesian Approach to Generalization Bounds for Graph Neural Networks](https://arxiv.org/abs/2012.07690) |Valentin ||
+| 11/02/2025 | 12:00  | 1.20 | [Data thinning for convolution-closed distributions](https://www.jmlr.org/papers/v25/23-0446.html)](https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf)  | François  ||
+| 18/02/2025 | 12:00  | 1.20/MR1 |   | Stefano  ||
+| 25/02/2025 | 12:00  | 1.20/MR1 |  | Kia  ||
+| 04/03/2025 | 12:00  | 1.20/MR1 |  |      ||
+| 11/03/2025 | 12:00  | 1.20/MR1 |  |      ||
+| 18/03/2025 | 12:00  | 1.20/MR1 |  |      ||
+| 25/03/2025 | 12:00  | 1.20/MR1 |  |      ||
+| 04/01/2025 | 12:00  | 1.20/MR1 |  |      ||
 
 ## 2024
 
