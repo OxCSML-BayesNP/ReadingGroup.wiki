@@ -10,7 +10,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 04/02/2025 | 12:00  | Meeting Room 1  | [A PAC-Bayesian Approach to Generalization Bounds for Graph Neural Networks](https://arxiv.org/abs/2012.07690) |Valentin ||
 | 11/02/2025 | 12:00  | 1.20 | [Data thinning for convolution-closed distributions](https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf)  | François  ||
 | 18/02/2025 | 13:00  | 1.20/MR1 | [Prediction-Powered E-Values](https://arxiv.org/abs/2502.04294)  | Stefano  ||
-| 25/02/2025 | 12:00  | 1.20/MR1 |  | Kia  ||
+| 25/02/2025 | 12:00  | 1.20/MR1 | [Optimal Conformal Prediction for Small Areas](https://arxiv.org/abs/2204.08122) | Kia  ||
 | 04/03/2025 | 12:00  | 1.20/MR1 |  |      ||
 | 11/03/2025 | 12:00  | 1.20/MR1 |  |      ||
 | 18/03/2025 | 12:00  | 1.20/MR1 |  |      ||
