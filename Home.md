@@ -11,7 +11,7 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 11/02/2025 | 12:00  | 1.20 | [Data thinning for convolution-closed distributions](https://www.jmlr.org/papers/volume25/23-0446/23-0446.pdf)  | François  ||
 | 18/02/2025 | 13:00  | 1.20/MR1 | [Prediction-Powered E-Values](https://arxiv.org/abs/2502.04294)  | Stefano  ||
 | 25/02/2025 | 12:00  | 1.20/MR1 | [Optimal Conformal Prediction for Small Areas](https://arxiv.org/abs/2204.08122) | Kia  ||
-| 04/03/2025 | 12:00  | 1.20/MR1 | [A unified recipe for deriving (time-uniform) PAC-Bayes bounds](https://arxiv.org/abs/2302.03421) |  Valentin    ||
+| 04/03/2025 | 12:00  | 1.20/MR1 | [A unified recipe for deriving (time-uniform) PAC-Bayes bounds](https://arxiv.org/abs/2302.03421) up to page 21 |  Valentin    ||
 | 11/03/2025 | 12:00  | 1.20/MR1 |  |      ||
 | 18/03/2025 | 12:00  | 1.20/MR1 |  |      ||
 | 25/03/2025 | 12:00  | 1.20/MR1 |  |      ||
