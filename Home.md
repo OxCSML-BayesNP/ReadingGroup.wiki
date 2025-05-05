@@ -14,6 +14,14 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 04/03/2025 | 12:00  | 1.20/MR1 | [A unified recipe for deriving (time-uniform) PAC-Bayes bounds](https://arxiv.org/abs/2302.03421) up to page 21 |  Valentin    ||
 | 18/03/2025 | 12:00  | 1.20/MR1 | Some connections between PPI, doubly robust machine learning, the Augmented Inverse Propensity Weighted Estimator, Neyman orthogonality and control variates. The following [slides](https://maxkasy.github.io/home/files/teaching/ML_Oxford_2022/debiased_ml_slides.pdf) may be useful|   François   ||
 | 01/04/2025 | 12:00  | 1.20/MR1 | [Outcome-Informed Weighting for Robust ATE Estimation](https://arxiv.org/abs/2503.15989)|  Linying Yang    | Guest Speaker |
+| 29/04/2025 | 12:00  | 1.20/MR1 | [Reliable Active Learning via Influence Functions](https://openreview.net/forum?id=dN9YICB6hN)|  Stefano    |  |
+| 20/05/2025 | 12:00  | 1.20/MR1 |  |  Kia    |  |
+| 27/05/2025 | 12:00  | 1.20/MR1 |  |  Valentin   |  |
+| 03/06/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
+| 10/06/2025 | 12:00  | 1.20/MR1 |  |  Stefano   |  |
+| 17/06/2025 | 12:00  | 1.20/MR1 |  |  Kia   |  |
+| 24/06/2025 | 12:00  | 1.20/MR1 |  |  Valentin   |  |
+| 01/07/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
 
 ## 2024
 
