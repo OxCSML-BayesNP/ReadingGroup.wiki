@@ -16,12 +16,11 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 01/04/2025 | 12:00  | 1.20/MR1 | [Outcome-Informed Weighting for Robust ATE Estimation](https://arxiv.org/abs/2503.15989)|  Linying Yang    | Guest Speaker |
 | 29/04/2025 | 12:00  | 1.20/MR1 | [Reliable Active Learning via Influence Functions](https://openreview.net/forum?id=dN9YICB6hN)|  Stefano    |  |
 | 28/05/2025 | 11:00  | 1.20/MR1 | [Influence-Guided Diffusion for Dataset Distillation](https://openreview.net/pdf?id=0whx8MhysK) |  Kia    |  |
-| 27/05/2025 | 12:00  | 1.20/MR1 |  |  Valentin   |  |
-| 03/06/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
-| 10/06/2025 | 12:00  | 1.20/MR1 |  |  Stefano   |  |
-| 17/06/2025 | 12:00  | 1.20/MR1 |  |  Kia   |  |
-| 24/06/2025 | 12:00  | 1.20/MR1 |  |  Valentin   |  |
-| 01/07/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
+| 03/06/2025 | 12:00  | 1.20/MR1 |  |  Valentin   |  |
+| 10/06/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
+| 17/06/2025 | 12:00  | 1.20/MR1 |  |  Stefano   |  |
+| 01/07/2025 | 12:00  | 1.20/MR1 |  |  Kia   |  |
+
 
 ## 2024
 
