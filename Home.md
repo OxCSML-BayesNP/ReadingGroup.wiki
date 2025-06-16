@@ -17,9 +17,8 @@ This reading group at Oxford Statistics covers area related to Bayesian (nonpara
 | 29/04/2025 | 12:00  | 1.20/MR1 | [Reliable Active Learning via Influence Functions](https://openreview.net/forum?id=dN9YICB6hN)|  Stefano    |  |
 | 28/05/2025 | 11:00  | 1.20/MR1 | [Influence-Guided Diffusion for Dataset Distillation](https://openreview.net/pdf?id=0whx8MhysK) |  Kia    |  |
 | 03/06/2025 | 12:00  | 1.20/MR1 | [Bayesian Inference for Vertex-Series-Parallel Partial Orders](https://arxiv.org/pdf/2306.15827) |  Valentin   |  |
-| 10/06/2025 | 12:00  | 1.20/MR1 |  |  François   |  |
-| 17/06/2025 | 12:00  | 1.20/MR1 |  |  Stefano   |  |
-| 01/07/2025 | 12:00  | 1.20/MR1 |  |  Kia   |  |
+| 10/06/2025 | 12:00  | 1.20/MR1 | [Model Collapse Demystified: The Case of Regression](https://arxiv.org/abs/2402.07712) |  François   |  |
+| 17/06/2025 | 12:00  | 1.20/MR1 | [Conformal Prediction Beyond the Seen: A Missing Mass Perspective for Uncertainty Quantification in Generative Models](https://arxiv.org/abs/2506.05497) |  Kia   |  |
 
 
 ## 2024
